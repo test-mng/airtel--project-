@@ -1,2 +1,4 @@
-my laptop is 40 k in hp company 
+my laptop is hp 
+pipeline 
+
 
