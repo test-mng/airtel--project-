@@ -1,4 +1,8 @@
-my laptop is hp 
-pipeline 
+<<<<<<< HEAD
 
+
+
+=======
+pipeline 
+>>>>>>> f2
 
